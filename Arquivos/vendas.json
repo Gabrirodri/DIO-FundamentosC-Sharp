@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Produto": "Material de escritorio",
+    "Preco": 25.0,
+    "Datavenda": "2025-09-20T00:00:00"
+  },
+  {
+    "Id": 2,
+    "Produto": "licenca de software ",
+    "Preco": 110.0,
+    "Datavenda": "2024-10-20T00:00:00"
+  }
+]
